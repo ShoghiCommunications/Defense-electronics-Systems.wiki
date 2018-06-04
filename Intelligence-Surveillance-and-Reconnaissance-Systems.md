@@ -1,0 +1,5 @@
+
+
+
+![ISR Solutions](https://www.shoghicom.com/resource/images/product-cat/banner1.jpg)
+Shoghi offers # Intelligence Surveillance and Reconnaissance (ISR) systems consisting of state-of-the art electronic surveillance systems which monitor signal transmissions in all bands of the electronic spectrum. Military and intelligence organizations all over the world use [ISR Systems](http://www.shoghi-isr.com/intelligence-surveillance-reconnaissance.php) for their signal intelligence ([Signal Intelligence](http://www.shoghi-isr.com/)) and communication intelligence ([Commmunication Intelligence](http://www.shoghi-isr.com/)) requirements. The amalgamation of intercepted data from multiple sources of signal intelligence along with advanced processing software applications forms the foundation of C4ISR systems for military and Air Force customers.
